@@ -1,51 +1,153 @@
-# Frequently asked questions
+# Frequently asked questions about skateboard art
 
-Short answers, each pointing to the page that explains it in detail and lists sources.
+Short answers to common questions about skateboard art: what it is, where deck graphics came from, how they are printed, how decks are built, and how to hang and care for them. Each answer is followed by a link to the page that explains the topic in detail. Sources are numbered in brackets and listed at the bottom of this page.
 
 ## About skateboard art
 
-**What is skateboard art?** The artwork that decorates skateboards, most often the graphic on the underside of the deck: logos, illustrations, paintings or photographs, printed in volume or made by hand. See [history](history.md).
+### What is skateboard art?
 
-**When did skateboards start to carry graphics?** Boards of the 1960s were modelled on small surfboards and carried little or no graphic on the underside. Wikipedia dates the first iconic hand-made deck art to the mid-1970s (Wes Humpston and Jim Muir for Dogtown Skateboards), and researcher Joel Lardner links the rise of deck graphics to the late 1970s, when magazines began photographing the undersides of decks. See [history](history.md).
+Skateboard art is the artwork that decorates skateboards, most often the graphic on the underside of the deck: logos, illustrations, paintings or photographs, printed in volume or made by hand. The Museum of Design Atlanta (MODA), which staged the 2012 exhibition *Skate It or Hang It?! The Evolution of Skateboard Art*, describes personalized boards as a means of self-expression for skaters and notes that manufacturers began hiring graphic designers to create skater-specific imagery [1]. See [history](history.md).
 
-**Who are notable skateboard artists?** Published sources discuss Jim Phillips (Santa Cruz), Vernon Courtlandt Johnson (Powell-Peralta), Wes Humpston and Jim Muir (Dogtown), Craig Stecyk, Sean Cliver, Pushead and Mark Gonzales, among others. See [history](history.md).
+### What is skateboard wall art?
 
-**Have artists from outside skateboarding made decks?** Yes. Supreme, founded in New York in 1994, has released decks with artists including KAWS (2001), Takashi Murakami (2007) and Damien Hirst, according to Complex and Wikipedia. See [history](history.md).
+Skateboard wall art is a skateboard deck, or a set of decks, displayed on a wall for its graphic rather than used for riding. Museums collect decks as art objects in their own right: the Museum of Fine Arts, Boston, for example, holds a 2003 "Obey Logo Deck" by Shepard Fairey, catalogued as transfer-printed plywood [2]. See [displaying and care](displaying-and-care.md).
 
-**Are old decks collectible?** Museums and auction houses treat some as collectible objects: the Smithsonian holds a 1986 Tony Hawk pro model, the Design Museum in London staged a skateboard design exhibition in 2023–24, and Julien's Auctions held a vintage skate sale in 2025. Prices vary with the deck, its condition and the market, and this guide gives no valuations. See [history](history.md).
+### When did skateboards start to carry graphics?
+
+Boards of the 1960s were modelled on small surfboards and carried little or no graphic on the underside. Wikipedia dates the first iconic hand-made deck art to the mid-1970s (Wes Humpston and Jim Muir for Dogtown Skateboards) [3], and researcher Joel Lardner links the rise of deck graphics to the late 1970s, when magazines began photographing the undersides of decks [4]. See [history](history.md).
+
+### What is the history of skateboard graphics in brief?
+
+Early boards had little decoration; in the mid-1970s Dogtown's hand-drawn designs made the underside a canvas; the 1980s brought illustrated icons such as Santa Cruz's Screaming Hand by Jim Phillips and Powell-Peralta's skull imagery by Vernon Courtlandt Johnson; in the 1990s graphics became central to brand identity; and later artist collaborations, museum exhibitions and auctions treated some decks as collectible art [3][4][5]. See [history](history.md).
+
+### Who are famous skateboard artists?
+
+Published sources discuss Jim Phillips (Santa Cruz), Vernon Courtlandt Johnson (Powell-Peralta), Wes Humpston and Jim Muir (Dogtown), Craig Stecyk, Sean Cliver, Pushead and Mark Gonzales, among others [3][5][6]. Sean Cliver's book *Disposable: A History of Skateboard Art* (2004) profiles artists including Phillips, Johnson, Stecyk, Humpston, Pushead, Gonzales, Ed Templeton and Barry McGee [6]. See [history](history.md).
+
+### Have artists from outside skateboarding made decks?
+
+Yes. Supreme, founded in New York in 1994, has released decks with artists including KAWS (2001), Takashi Murakami (2007) and Damien Hirst, according to Complex and Wikipedia [7][8]. See [history](history.md).
+
+### Are old decks collectible?
+
+Museums and auction houses treat some as collectible objects: the Smithsonian holds a 1986 Tony Hawk pro model [9], the Design Museum in London staged a skateboard design exhibition in 2023–24 [10], and Julien's Auctions held a vintage skate sale in 2025 [11]. Prices vary with the deck, its condition and the market, and this guide gives no valuations. See [history](history.md).
 
 ## Printing
 
-**How are graphics put on a deck?** Four main ways: heat transfer, screen printing, UV direct printing and hand painting. Most mass-produced decks use heat transfer because it follows the deck's curves. See [printing methods](printing-methods.md).
+### How are skateboard decks printed?
 
-**Which printing method lasts longest?** Sources disagree, and several sell one of the methods. One printing company says screen printing is more durable than heat transfer; a supplier says digitally printed transfers adhere as well as screen prints. All agree that graphics on ridden decks wear whatever the method. For a deck on a wall, light, handling and humidity matter more. See [printing methods](printing-methods.md).
+Graphics are usually applied to the finished, shaped deck by one of four main methods: **heat transfer**, **screen printing**, **UV direct printing** and **hand painting** [12][13]. A deck printer describes heat transfer, in which the graphic is printed in reverse on a carrier sheet and moved onto the deck with heat and pressure, as the industry standard, because it gives a good print on the curved bottom of a deck [14]. See [printing methods](printing-methods.md).
+
+### What is the difference between screen printing and heat transfer on a skateboard?
+
+In screen printing, ink is pushed through a stencilled mesh directly onto the deck, with one screen per colour [15]. In heat transfer, the ink is first printed onto a carrier sheet, which is then pressed onto the deck with a heated roller [12][14]. Heat transfer follows concave and kicks, while a deck supplier says direct screen printing is restricted in print area by the curved deck [13][16]. On durability the sources disagree, and several sell one of the methods [12][16]. See [printing methods](printing-methods.md).
+
+### Which printing method lasts longest?
+
+Sources disagree, and several sell one of the methods. One printing company says screen printing is more durable than heat transfer [12]; a supplier says digitally printed transfers adhere as well as screen prints [16]. The sources agree that graphics on ridden decks wear whatever the method [13]. For a deck on a wall, light, handling and humidity matter more. See [printing methods](printing-methods.md) and [displaying and care](displaying-and-care.md).
+
+### What paint is used to paint a skateboard deck?
+
+A skate retailer and a paint company describe sketching the design and applying thin layers of acrylic paint, or using paint pens for fine lines, then sealing the deck with clear varnish or lacquer [17][18]. On a factory-finished deck the glossy coating is first scuffed with fine sandpaper so the paint can hold [17][18]. See [printing methods](printing-methods.md).
 
 ## Construction
 
-**What is a deck made of?** Typically seven thin veneers, usually sugar maple, glued with alternating grain and pressed into shape. See [deck construction](deck-construction.md).
+### What is a deck made of?
 
-**Does "Canadian maple" mean a better deck?** One deck maker says the species (hard rock or sugar maple) is the real specification, that climate affects growth, and that the phrase carries no certification. See [deck construction](deck-construction.md).
+Typically seven thin veneers, usually sugar maple, glued with alternating grain and pressed into shape [19][20]. See [deck construction](deck-construction.md).
 
-**What size is a typical deck?** One brand's guide says most adult street skaters ride about 8.0 to 8.5 inches (about 203–216 mm) wide; lengths are about 31 to 32 inches. Kids' decks are narrower and transition decks wider. See [deck construction](deck-construction.md).
+### What is a 7-ply skateboard deck?
 
-**What is concave?** The curve across the width of the deck, with the rails higher than the centre. See [deck construction](deck-construction.md).
+A 7-ply deck is a deck built from seven veneers, each about 1.6 mm (1/16 inch) thick [19]. The grain alternates: the face and longitudinal veneers run nose to tail, and the two crossbands run across the width, which gives strength in both directions and helps the deck hold its concave [19][20]. Seven plies is a common standard, not a rule [21][22]. See [deck construction](deck-construction.md).
+
+### What does "Canadian maple" mean?
+
+One deck maker says the species (hard rock or sugar maple) is the real specification, that sugar maple from a cold northern climate grows slowly with tight rings, and that sugar maple grows on both sides of the Canada–US border, so "Canadian maple" is shorthand for cold-climate hard rock maple and carries no certification [22]. See [deck construction](deck-construction.md).
+
+### How is a skateboard deck made?
+
+Veneers are dried, stacked in sequence and pressed in a mould that gives the board its shape and concave; the pressed blanks cure, then CNC or hand routers cut out the outline, and the deck is sanded, coated and printed [20][21][23]. See [deck construction](deck-construction.md).
+
+### What size is a typical deck?
+
+One brand's guide says most adult street skaters ride about 8.0 to 8.5 inches (about 203–216 mm) wide; lengths are about 31 to 32 inches [24]. Kids' decks are narrower and transition decks wider [24][25]. See [deck construction](deck-construction.md).
+
+### What is concave?
+
+The curve across the width of the deck, with the rails higher than the centre. It is usually described as mellow, medium or steep, and a skate wiki notes that no maker states the depth in millimetres [25]. See [deck construction](deck-construction.md).
 
 ## Display and care
 
-**Can I hang a deck on a wall?** Yes. Common approaches are brackets or pegs, floating mounts, edge holders and shelves. Match the fixings to your wall and the weight, and follow the maker's instructions. See [displaying and care](displaying-and-care.md).
+### How do you hang a skateboard on a wall?
 
-**How should I arrange several decks?** Plan with paper templates, keep gaps equal, pick one alignment and use a spirit level across the group. For a triptych, keep the boards in order with tops aligned. See [displaying and care](displaying-and-care.md).
+Common approaches are brackets or pegs, floating mounts, edge holders and shelves; wikiHow also describes hanging a deck from its truck holes with fishing line on a nail or hook [26]. Match the fixings to your wall and the combined weight of mount and deck, check for hidden cables and pipes before drilling, and follow the mount maker's instructions. See [displaying and care](displaying-and-care.md).
 
-**Will sunlight damage a deck?** The Canadian Conservation Institute says light damage to wood and painted surfaces is cumulative and irreversible. Avoid direct sun and heat sources. See [displaying and care](displaying-and-care.md).
+### Can you hang a skateboard horizontally?
 
-**How do I clean a printed or painted deck?** Dust with a soft dry brush or cloth; for marks use a barely damp cloth and dry at once, testing on a hidden area first. Avoid solvents, abrasives, oils and waxes. See [displaying and care](displaying-and-care.md).
+Yes. Decks are usually hung vertically, but some graphics read better horizontally; tape up a paper template to judge the orientation before drilling. See [displaying and care](displaying-and-care.md).
 
-**Is a display deck safe to skate?** Not necessarily. Retailers distinguish rideable blank decks from drawing boards made for artwork. If a deck is meant to be ridden, the seller should say so. See [deck construction](deck-construction.md).
+### What is a skateboard triptych?
+
+A triptych is an artwork in three parts meant to be seen together; a skateboard triptych is three decks displayed as one work. When hanging one, check the left-to-right order, align the tops, keep the gaps identical and use a spirit level across all three. See [displaying and care](displaying-and-care.md).
+
+### How should I arrange several decks?
+
+Plan with paper templates, keep gaps equal, pick one alignment and use a spirit level across the group. For a triptych, keep the boards in order with tops aligned. See [displaying and care](displaying-and-care.md).
+
+### Will sunlight damage a deck?
+
+The Canadian Conservation Institute says light damage to wood and painted surfaces is cumulative and irreversible [27]. Avoid direct sun and heat sources. See [displaying and care](displaying-and-care.md).
+
+### How do I clean a printed or painted deck?
+
+Dust with a soft dry brush or cloth; for marks use a barely damp cloth and dry at once, testing on a hidden area first [27]. Avoid solvents, abrasives, oils and waxes [27]. See [displaying and care](displaying-and-care.md).
+
+### Is a display deck safe to skate?
+
+Not necessarily. Retailers distinguish rideable blank decks from drawing boards made for artwork [17]. If a deck is meant to be ridden, the seller should say so. See [deck construction](deck-construction.md).
 
 ## About this guide
 
-**Who maintains it?** See the [maintainer note](about-deckarts.md) and the [README](../README.md).
+### Who maintains it?
 
-**Can I reuse the text?** Yes, under Creative Commons Attribution 4.0 (CC BY 4.0); see the [README](../README.md). Quoted material remains its owners' property.
+See the [maintainer note](about-deckarts.md) and the [README](../README.md).
 
-**I found a mistake or a better source.** Please open an issue or pull request with a link to a source for any factual claim.
+### Can I reuse the text?
+
+Yes, under Creative Commons Attribution 4.0 (CC BY 4.0); see the [README](../README.md). Quoted material remains its owners' property.
+
+### I found a mistake or a better source.
+
+Please open an issue or pull request with a link to a source for any factual claim.
+
+## Sources
+
+Retrieved in December 2026. Sources 3–25 are the sources cited on the linked pages, where the details are discussed.
+
+1. Museum of Design Atlanta (MODA), "Skate It or Hang It: The Evolution of Skateboard Art" (2012) – https://www.museumofdesign.org/skate-it-or-hang-it-the-evolution-of-skateboard-art
+2. Museum of Fine Arts, Boston, "Obey Logo Deck (skateboard)", Shepard Fairey, 2003 – https://collections.mfa.org/objects/570803/obey-logo-deck-skateboard
+3. Wikipedia, "Skateboarding" – https://en.wikipedia.org/wiki/Skateboarding
+4. Joel Lardner, "'Don't Push Me Around': An Enquiry into the Origins, Function and Continuing Impact of Illustrated Graphics within 1980's Skateboard Culture", Arts University Bournemouth (2023) – https://research.aub.ac.uk/id/eprint/413/1/Confia%202023%20Joel%20Lardner%20.pdf
+5. Skateboarding Hall of Fame and Museum, "Jim Phillips" (2017) – https://skateboardinghalloffame.org/shof-2017/jim-phillips-2017/
+6. The Deck Wall, "Disposable: A History of Skateboard Art (2004)" – https://www.thedeckwall.com/books/disposable-a-history-of-skateboard-art
+7. Complex, "A History of Supreme's Artist Collaborations" (2020) – https://www.complex.com/style/a/matt-welty/history-supreme-artist-collaboration
+8. Wikipedia, "Supreme (brand)" – https://en.wikipedia.org/wiki/Supreme_(brand)
+9. Jane Rogers, "Tony Hawk skates into history", National Museum of American History (2011) – https://www.americanhistory.si.edu/explore/stories/tony-hawk-skates-history
+10. Design Museum, London, "SKATEBOARD" (2023–24) – https://designmuseum.org/exhibitions-and-displays/skateboard
+11. Julien's Auctions, "'Skate Culture' & 'Street Art' Auctions Rewrite The Rules of Collecting" (2025) – https://www.juliensauctions.com/en/articles/street-smarts-skate-culture-street-art-auctions-rewrite-rules-of-collecting
+12. Back & Forth, "Screen Printed vs Heat Transferred Skateboard Decks" (2023, updated 2024) – https://www.backandforthprint.com/post/screen-printed-vs-heat-transferred-skateboard-decks
+13. Polyprint Technology, "UV Printing on Skateboard Decks" – https://polyprint-usa.com/surfaces/uv-printing-on-skateboard-decks/
+14. Point Distribution, "Skateboard printing 101" – https://pointdistribution.com/skateboard-printing-101/
+15. Caitlin Condell, "Pushed Through A Screen", Cooper Hewitt, Smithsonian Design Museum (2015) – https://www.cooperhewitt.org/2015/05/13/andy-warhol-screenprinting/
+16. Point Distribution, "Deck-Printing Options" – https://pointdistribution.com/printing-options/
+17. Skatewarehouse.co.uk, "How to Paint a Skateboard" (2026) – https://www.skatewarehouse.co.uk/blogs/buyer-guides/draw-or-paint-your-own-skateboard
+18. Angelus Direct, "How to Paint a Skateboard Deck: Step by Step Guide" (2026) – https://angelusdirect.com/blogs/news/how-to-customize-and-paint-a-skateboard-deck-step-by-step-guide
+19. Luke Walter, "What makes a good skateboard deck?", Oregon State University (2021) – https://www.timberaid.com/calculator/articles/what-makes-good-skateboard-deck/
+20. Rubén A. Ananías, Natalia Pérez Peña and Maximilian Wentzel, "Keeping feet on the wood", chapter 25 in a 2022 volume on wood in sports equipment – http://ananias.ubb.cl/SKATEBOARDING-Keeping%20feet%20on%20the%20wood-Ch25_2022_Wood-in-sport-equipment_Heritage-present-perspective.pdf
+21. REAL Skateboards, "Shape Guide" – https://www.realskateboards.com/shapeguide/
+22. WeSkate Co, "Deck Guide" (2026) – https://weskateco.com/guides/deck-guide
+23. Noel Wanner, "The Science and Art of Skateboard Design", Exploratorium – https://annex.exploratorium.edu/skateboarding/skatedesign.html
+24. Opera Skateboards, "Skateboard Deck Size Chart and Guide" – https://operaskateboards.com/pages/skateboard-deck-size-guide
+25. SkateWiki by SKATE.CH, "Deck shapes, concave and kicks" (2026) – https://blog.skate.ch/en/wiki/deck-shapes-concave
+26. wikiHow, "How to Hang a Skateboard on a Wall: Best Methods" (updated 2025) – https://www.wikihow.com/Hang-a-Skateboard-on-a-Wall
+27. Canadian Conservation Institute, "Basic care – Wooden masks" (2018) – https://www.canada.ca/en/conservation-institute/services/care-objects/furniture-wooden-objects-basketry/basic-care-wooden-masks.html

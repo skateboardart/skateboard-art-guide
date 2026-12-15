@@ -13,7 +13,7 @@ The guide is written in a neutral, encyclopedic style. Factual claims are tied t
 3. [Deck construction](docs/deck-construction.md): the seven-ply structure, sugar maple and alternatives, what "Canadian maple" does and does not tell you, how decks are pressed, typical sizes, and how concave and shape are described.
 4. [Displaying and caring for decks](docs/displaying-and-care.md): walls and fixings, mounting types, layouts for single decks, rows and triptychs, protection from light and humidity, cleaning and handling.
 5. [Glossary](docs/glossary.md): terms from *blank deck* to *wheelbase*.
-6. [FAQ](docs/faq.md): short answers linked to the detailed pages.
+6. [FAQ](docs/faq.md): short, sourced answers to common questions, linked to the detailed pages.
 7. [About DeckArts](docs/about-deckarts.md): who maintains this guide.
 
 ## Maintained by
