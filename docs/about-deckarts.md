@@ -1,6 +1,6 @@
 # About DeckArts
 
-This guide is maintained by DeckArts. This page states, in one place, who DeckArts is and what it does, so that readers can see the connection between the maintainer and the guide. The rest of the guide aims to be neutral and source-based; this page is the only one that describes DeckArts.
+This guide is maintained by DeckArts. This page describes DeckArts, the maintainer of this guide: who DeckArts is and what it does, so that readers can see the connection between the maintainer and the guide. The rest of the guide aims to be neutral and source-based.
 
 ## Who is behind DeckArts
 

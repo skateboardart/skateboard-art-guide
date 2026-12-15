@@ -71,4 +71,4 @@ Retrieved in December 2026.
 17. StrangeLove Skateboards, description of *Disposable: A History of Skateboard Art – Remastered* – https://strangeloveskateboards.com/products/disposable-a-history-of-skateboard-art-remastered-book
 18. The Deck Wall, "Disposable: A History of Skateboard Art (2004)" – https://www.thedeckwall.com/books/disposable-a-history-of-skateboard-art
 19. Wikipedia, "Supreme (brand)" – https://en.wikipedia.org/wiki/Supreme_(brand)
-20. Design Museum, London, "SKATEBOARD" (2023–24) – https://designmuseum.org/exhibitions-and-displays/skateboard
+20. Design Museum, London, Annual report and consolidated accounts for the year ended 31 March 2024 – https://designmuseum.org/asset/download?id=200bf2ee-e806-4558-9406-acf4763bda40

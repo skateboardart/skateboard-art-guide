@@ -84,15 +84,15 @@ Common approaches are brackets or pegs, floating mounts, edge holders and shelve
 
 ### Can you hang a skateboard horizontally?
 
-Yes. Decks are usually hung vertically, but some graphics read better horizontally; tape up a paper template to judge the orientation before drilling. See [displaying and care](displaying-and-care.md).
+Yes. Skateboard graphics can be vertical or horizontal, and some wall mounts can be used for either [28]; tape up a paper template to judge the orientation before drilling [29]. See [displaying and care](displaying-and-care.md).
 
 ### What is a skateboard triptych?
 
-A triptych is an artwork in three parts meant to be seen together; a skateboard triptych is three decks displayed as one work. When hanging one, check the left-to-right order, align the tops, keep the gaps identical and use a spirit level across all three. See [displaying and care](displaying-and-care.md).
+A triptych is an artwork in three panels, which can be joined or placed next to each other [30]; a skateboard triptych is three decks displayed as one work. When hanging one, check the left-to-right order, align the tops, keep the gaps identical [29][31] and check the level of each deck [31]. See [displaying and care](displaying-and-care.md).
 
 ### How should I arrange several decks?
 
-Plan with paper templates, keep gaps equal, pick one alignment and use a spirit level across the group. For a triptych, keep the boards in order with tops aligned. See [displaying and care](displaying-and-care.md).
+Plan with paper templates taped to the wall [29], keep gaps equal [29][31], pick one alignment and check the level across the group [31]. wikiHow suggests using measuring tape and a pencil to space several decks evenly [26]. For a triptych, keep the boards in order with tops aligned. See [displaying and care](displaying-and-care.md).
 
 ### Will sunlight damage a deck?
 
@@ -133,7 +133,7 @@ Retrieved in December 2026. Sources 3–25 are the sources cited on the linked p
 7. Complex, "A History of Supreme's Artist Collaborations" (2020) – https://www.complex.com/style/a/matt-welty/history-supreme-artist-collaboration
 8. Wikipedia, "Supreme (brand)" – https://en.wikipedia.org/wiki/Supreme_(brand)
 9. Jane Rogers, "Tony Hawk skates into history", National Museum of American History (2011) – https://www.americanhistory.si.edu/explore/stories/tony-hawk-skates-history
-10. Design Museum, London, "SKATEBOARD" (2023–24) – https://designmuseum.org/exhibitions-and-displays/skateboard
+10. Design Museum, London, Annual report and consolidated accounts for the year ended 31 March 2024 – https://designmuseum.org/asset/download?id=200bf2ee-e806-4558-9406-acf4763bda40
 11. Julien's Auctions, "'Skate Culture' & 'Street Art' Auctions Rewrite The Rules of Collecting" (2025) – https://www.juliensauctions.com/en/articles/street-smarts-skate-culture-street-art-auctions-rewrite-rules-of-collecting
 12. Back & Forth, "Screen Printed vs Heat Transferred Skateboard Decks" (2023, updated 2024) – https://www.backandforthprint.com/post/screen-printed-vs-heat-transferred-skateboard-decks
 13. Polyprint Technology, "UV Printing on Skateboard Decks" – https://polyprint-usa.com/surfaces/uv-printing-on-skateboard-decks/
@@ -151,3 +151,7 @@ Retrieved in December 2026. Sources 3–25 are the sources cited on the linked p
 25. SkateWiki by SKATE.CH, "Deck shapes, concave and kicks" (2026) – https://blog.skate.ch/en/wiki/deck-shapes-concave
 26. wikiHow, "How to Hang a Skateboard on a Wall: Best Methods" (updated 2025) – https://www.wikihow.com/Hang-a-Skateboard-on-a-Wall
 27. Canadian Conservation Institute, "Basic care – Wooden masks" (2018) – https://www.canada.ca/en/conservation-institute/services/care-objects/furniture-wooden-objects-basketry/basic-care-wooden-masks.html
+28. Skatewarehouse.co.uk, "Skateboard Deck Wall Mounting" (2024) – https://www.skatewarehouse.co.uk/blogs/buyer-guides/skateboard-deck-wall-mounting
+29. Madten, "How to hang a gallery wall: spacing, height and layouts" (updated 2026) – https://www.madten.com/journal/decorate/gallery-wall-layouts
+30. Tate, "Triptych" (art term) – https://www.tate.org.uk/art/art-terms/triptych
+31. Frameology, "How to hang a gallery wall evenly: rules and tips" (2026) – https://frameology.com/blogs/resources/gallery-wall-template-method
