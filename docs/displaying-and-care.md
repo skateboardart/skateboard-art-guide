@@ -13,7 +13,7 @@ This page gives general guidance for hanging a skateboard deck and keeping it in
 
 ## 2. Choosing a wall and a position
 
-- **Wall type matters.** Masonry, brick, plasterboard and timber studs need different plugs or anchors. Use fixings rated for the combined weight of mount and deck, and read the rating on the packet.
+- **Wall type matters.** Masonry, brick, plasterboard and timber studs need different fixings: for example, wood screws into studs, masonry plugs for brick or concrete, or heavy-duty anchors for hollow drywall [15]. Use fixings rated for the combined weight of mount and deck, and read the rating on the packet.
 - **Check for hidden cables and pipes** before drilling; wikiHow suggests using a stud finder for this [6].
 - **Eye level is a common starting point.** Pictures are often hung at eye level; Martha Stewart suggests placing the centre of a piece hung at average eye level 57 to 60 inches (about 145 to 152 cm) from the floor, and notes that furniture and the architecture of the space may justify another height [7].
 - **Keep clear of hazards:** narrow hallways where it could be knocked, and positions over radiators, heaters, fireplaces and heat vents [1].
@@ -25,14 +25,14 @@ Each has trade-offs and none is best for every case.
 
 | Type | How it works | Notes |
 |---|---|---|
-| Brackets or pegs | Fixed to the wall; the deck rests on supports | Usually reversible and avoids drilling the deck. Check the supports fit the deck's width and curve. |
-| Floating mount | Hidden supports so the deck seems to hover | Clean look; relies on a precise fit. |
-| Edge clips or holders | Hold the deck by its edges | Check how hard they press on the finish. |
-| Hooks through truck holes | Use existing holes | Only for decks that have holes; the weight is carried by small areas of wood. |
-| Shelf or ledge | The deck rests or leans on a ledge | Easy to rearrange; easier to knock over. |
-| Adhesive strips | Stick-on fixing | Check the product's weight rating and its guidance on surfaces; test on your wall first. |
+| Brackets, hooks or pegs | Fixed to the wall; the deck rests on supports | One mounting guide suggests padded supports under the flat deck rather than under the trucks, and foam, felt or cloth on bare metal contact points [15]. |
+| Floating shelf brackets | A short shelf bracket set fixed to the wall | Listed by one mounting guide as an option for supporting a deck [15]. |
+| Edge holders | Hold the deck by its edges | One manufacturer describes spring-loaded arms with rubber contact points that hold the deck's edges, with nothing screwed into the deck [16]. |
+| Through the truck holes | Use existing holes, for example fishing line through the holes or bolts through the deck [6][16] | Only for decks that have truck holes [6]. |
+| Rope | Two screws hold a rope from which the board hangs by a truck | Described by wikiHow as a way to store a skateboard on a wall [6]. |
+| Adhesive hooks | Stick-on fixing, for example for fishing line | One guide suggests removable adhesive hooks only for a light bare deck on a smooth surface, rated well above the board's weight, and says drilling or proper anchors is more reliable otherwise [15]. |
 
-Whatever you choose: prefer soft contact points that will not scratch the printed face; make sure the deck's weight is carried over a reasonable area, not one tiny point; and do not drill a deck you want to keep intact unless you are certain of the position. If unsure, ask the maker which mounts suit the deck.
+Whatever you choose: prefer soft contact points that will not scratch the printed face [15]; make sure the deck's weight is carried over a reasonable area, not one tiny point [15]; and do not drill a deck you want to keep intact unless you are certain of the position. If unsure, ask the maker which mounts suit the deck.
 
 ## 4. Layouts: single decks, rows and triptychs
 
@@ -49,8 +49,8 @@ Whatever you choose: prefer soft contact points that will not scratch the printe
 The Canadian Conservation Institute says light is especially harmful for wood because the damage is cumulative and irreversible: it can turn light woods dark and bleach dark woods, and can leave painted decoration discoloured and faded [1]. Its wider guidance adds that ultraviolet and infrared radiation are not needed for seeing and are simply damaging [2]. For a deck on a wall:
 
 - Avoid direct sunlight, and use blinds or curtains if needed [1]. Remember that a wall in shade at noon may get low sun late in the day or in winter.
-- Avoid very close spotlights.
-- If you own several decks, swapping them between brighter and darker walls spreads the exposure.
+- Avoid intense spot lamps placed close to the deck [2]; CCI notes that high-intensity lamps placed too close to a painted surface can cause local drying and, in the worst case, blistering of paint and varnish, and that the cooler, more diffused light of floodlights is preferable to the heat and intense beam of spotlights [3].
+- Light damage depends on both the light level and the time of exposure; CCI describes limiting display time, for example through display rotation, as a way to keep fading within acceptable limits [2].
 - Pigments and dyes differ in sensitivity, so one area of a graphic may fade before another [3].
 
 ## 6. Humidity and temperature
@@ -59,15 +59,14 @@ Wood swells a little when humidity rises and shrinks when the air dries. The Can
 
 - Choose a room with reasonably stable conditions, and avoid attics, basements and garages [1].
 - Keep decks away from fireplaces, heaters and heat vents [1].
-- Think twice about kitchens and bathrooms, where steam and grease are common.
+- CCI advises not to display an unframed painting near sources of greasy contaminants such as food preparation areas [17], and notes that rapid changes in humidity occur near heating and cooling ducts or radiators [12].
 - If a deck begins to warp, move it somewhere more stable and ask the maker for advice.
 
 ## 7. Cleaning
 
 - **Dust** with a soft, dry brush or microfibre cloth. Conservators dust wooden objects with a soft brush directed towards a vacuum nozzle covered with fine mesh [1].
 - **For marks,** use a barely damp cloth and dry the surface straight away; water spills can leave cloudy white patches on wood [1].
-- **Test first** on a small hidden area, such as an edge.
-- **Avoid** strong solvents, abrasive pads and general-purpose sprays, which can damage printed or painted graphics and coatings.
+- **Avoid solvents and commercial cleaners.** CCI warns that solvents can cause serious and irreversible damage to sensitive paint layers, and says never to use commercial paint cleaners on paintings [17].
 - **Skip oils and waxes.** The Institute advises against them on wooden objects because they can look good at first but later cause discolouration and stickiness [1]. A printed deck already has a coating.
 
 ## 8. Handling and storage
@@ -92,3 +91,6 @@ Retrieved in December 2026. The Canadian Conservation Institute pages are writte
 12. Canadian Conservation Institute, "Basic care – Paintings" – https://www.canada.ca/en/conservation-institute/services/care-objects/fine-art/basic-care-paintings.html
 13. Canadian Conservation Institute, "Storage and Display Guidelines for Paintings", CCI Notes 10/3 – https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/storage-display-guidelines-paintings.html
 14. Canadian Conservation Institute, "Wrapping a Painting", CCI Notes 10/16 – https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/wrapping-painting.html
+15. Skaters, "How to Hang a Skateboard: Wall Mount Guide" (2026) – https://skaters.si/how-to-hang-a-skateboard/
+16. Gravity Grabber, "How to Hang a Skateboard on the Wall (Without Drilling the Deck)" (2025) – https://www.gravitygrabber.com/blogs/resource-articles/choosing-the-right-skateboard-deck-wall-holder-for-your-boards
+17. Canadian Conservation Institute, "Cleaning Paintings: Precautions", CCI Notes 10/1 – https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/cleaning-paintings-precautions.html

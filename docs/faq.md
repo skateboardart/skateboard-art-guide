@@ -80,7 +80,7 @@ The curve across the width of the deck, with the rails higher than the centre. I
 
 ### How do you hang a skateboard on a wall?
 
-Common approaches are brackets or pegs, floating mounts, edge holders and shelves; wikiHow also describes hanging a deck from its truck holes with fishing line on a nail or hook [26]. Match the fixings to your wall and the combined weight of mount and deck, check for hidden cables and pipes before drilling, and follow the mount maker's instructions. See [displaying and care](displaying-and-care.md).
+Common approaches include brackets, hooks or shelf brackets that support the deck [32], edge holders that grip the deck's sides [33], and adhesive hooks [32]; wikiHow also describes hanging a deck from its truck holes with fishing line on a nail or hook [26]. Match the fixings to your wall and the combined weight of mount and deck, check for hidden cables and pipes before drilling, and follow the mount maker's instructions. See [displaying and care](displaying-and-care.md).
 
 ### Can you hang a skateboard horizontally?
 
@@ -155,3 +155,5 @@ Retrieved in December 2026. Sources 3–25 are the sources cited on the linked p
 29. Madten, "How to hang a gallery wall: spacing, height and layouts" (updated 2026) – https://www.madten.com/journal/decorate/gallery-wall-layouts
 30. Tate, "Triptych" (art term) – https://www.tate.org.uk/art/art-terms/triptych
 31. Frameology, "How to hang a gallery wall evenly: rules and tips" (2026) – https://frameology.com/blogs/resources/gallery-wall-template-method
+32. Skaters, "How to Hang a Skateboard: Wall Mount Guide" (2026) – https://skaters.si/how-to-hang-a-skateboard/
+33. Gravity Grabber, "How to Hang a Skateboard on the Wall (Without Drilling the Deck)" (2025) – https://www.gravitygrabber.com/blogs/resource-articles/choosing-the-right-skateboard-deck-wall-holder-for-your-boards
