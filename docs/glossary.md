@@ -1,5 +1,9 @@
 # Glossary
 
+*Last updated: 2026-12-20.*
+
+> **Key facts:** Short, source-backed definitions of 31 skateboard art, deck construction, printing, and display terms from *blank deck* to *wheelbase*.
+
 Short definitions of terms used in this guide. Sources are numbered in brackets and listed at the bottom; many are also cited on the [history](history.md), [deck construction](deck-construction.md) and [printing methods](printing-methods.md) pages.
 
 **Blank deck.** A real, rideable deck with no factory graphic, sold as a base for painting or printing. [1]
@@ -63,6 +67,14 @@ Short definitions of terms used in this guide. Sources are numbered in brackets 
 **Wheelbase.** The distance between the inner pair of truck bolt holes. [3]
 
 **White underbase.** A layer of opaque white ink printed beneath coloured ink to keep colours bright on natural wood or dark surfaces. [18][20]
+
+## Related pages
+
+- [History of skateboard graphics](history.md)
+- [Famous skateboard artists and iconic deck graphics](famous-artists-and-iconic-graphics.md)
+- [Deck construction](deck-construction.md)
+- [Printing methods](printing-methods.md)
+- [FAQ](faq.md)
 
 ## Sources
 

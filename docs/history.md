@@ -1,5 +1,9 @@
 # A short history of skateboard graphics
 
+*Last updated: 2026-12-20.*
+
+> **Key facts:** Early 1960s skateboards had little or no underside artwork [1]. Hand-drawn deck art emerged in the mid-1970s (including Dogtown) [1][3], followed by illustrated 1980s icons from Santa Cruz (Jim Phillips's *Screaming Hand*, 1985) and Powell-Peralta (Vernon Courtlandt Johnson) [4][5][7][9], brand-driven 1990s graphics, and contemporary museum exhibitions and artist collaborations [16][20].
+
 Skateboard graphics are the artwork printed, painted or stuck onto skateboards, most often on the underside of the deck. This page summarises how that artwork developed, from undecorated early boards to objects shown in museums and sold at auction. Sources are numbered in brackets and listed at the bottom. Where sources disagree, the page says so.
 
 ## 1. Before graphics: early boards
@@ -47,6 +51,13 @@ Displaying a deck on a wall is a common way to enjoy the artwork without riding 
 - Phillips's first published work (a cartoon in *Surfer Quarterly*) is dated spring 1961 by the Hall of Fame [4] and spring 1962 by SurferToday [5]. This guide says only "early 1960s" and does not state a year.
 - Prices reported by journalists are snapshots, not guarantees of current value.
 - Many well-known stories about individual graphics circulate online but are omitted here because they could not be checked against a source consulted for this guide.
+
+## Related pages
+
+- [Famous skateboard artists and iconic deck graphics](famous-artists-and-iconic-graphics.md)
+- [Printing methods](printing-methods.md)
+- [Glossary](glossary.md)
+- [FAQ](faq.md)
 
 ## Sources
 

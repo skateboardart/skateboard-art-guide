@@ -1,5 +1,19 @@
 # Deck construction: maple, plies, sizes and concave
 
+*Last updated: 2026-12-20.*
+
+> **Key facts:** A standard skateboard deck is a 7-ply cross-laminated board made of sugar maple (*Acer saccharum*, sold as hard rock maple), with each veneer about 1.6 mm (1/16 in) thick [1][2]. Most adult street decks measure 8.0–8.5 in (203–216 mm) wide and about 31–32.3 in (787–820 mm) long [9]. "Canadian maple" is informal shorthand for cold-climate hard rock maple and carries no certification [4].
+
+| Specification | Typical standard (sourced) |
+|---|---|
+| Plies | 7 cross-laminated veneers (5 longitudinal, 2 crossbands) [1][2] |
+| Veneer thickness | About 1.6 mm (1/16 in) per ply [1][2] |
+| Wood species | Sugar maple (*Acer saccharum* / hard rock maple) [2][4] |
+| Common adhesives | Polyvinyl acetate, polyurethane, or epoxy [2] |
+| Typical adult street width | 8.0–8.5 in (203–216 mm) [9] |
+| Typical street length | About 31–32.3 in (787–820 mm) [9] |
+| Typical wheelbase | About 13.9–14.5 in (353–368 mm) for 7.75–8.5 in widths [9] |
+
 This page describes how a modern skateboard deck is built: the wood, the layers, how it is pressed, typical sizes, and how concave and shape are described. Sources are numbered in brackets and listed at the bottom; information from deck makers or retailers is attributed to them.
 
 ## 1. The basic structure: seven plies
@@ -20,7 +34,7 @@ Seven plies is a common standard, not a rule. One well-known skate brand describ
 
 **Adhesives and moisture.** Common adhesives are polyvinyl acetate, polyurethane and epoxy [2]. Veneer must be dried before pressing; one maker cites plywood-standard targets of 10 per cent moisture or below for structural panels (12 per cent or below in the European standard) [4]. Wood takes up and releases moisture from the air, so a finished deck adjusts to the humidity of wherever it is kept [4][7]. See [displaying and care](displaying-and-care.md).
 
-## 3. How a deck is pressed and finished
+## 3. How is a skateboard deck made?
 
 1. **Veneers** are produced, with rotary-cut veneer the most used type [2], and dried before gluing [4].
 2. **Layup and pressing.** Veneers are stacked in sequence and pressed in a mould that gives the board its shape and concave. Piumarta describes polyvinyl glues in aluminium, metal or concrete forms, with several decks pressed at once [5]. A researcher cited in the 2022 chapter describes a high-density foam mould under a plastic sleeve, with a vacuum pump compressing the layers over the mould [2].
@@ -57,6 +71,14 @@ For lengths, one brand's standard shapes run from 7.5 in wide and 29 in long (wh
 ## 6. Blank decks and decks made for display
 
 Retailers distinguish **blank decks**, which are real, rideable decks without factory graphics, from **drawing boards**, which are made for artwork rather than riding and should be treated as display items [12]. Decks sold as wall art may therefore use the same maple construction as skate decks or a different board. If you are buying one for the wall, it is worth checking the species, the ply count and whether it is intended to be ridden.
+
+## Related pages
+
+- [Printing methods](printing-methods.md)
+- [Painting and customizing a skateboard deck](painting-and-customizing-decks.md)
+- [Wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md)
+- [Glossary](glossary.md)
+- [FAQ](faq.md)
 
 ## Sources
 

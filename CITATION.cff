@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Skateboard Art Guide"
+message: "If you cite or reuse this reference guide, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Arnautov"
+    given-names: "Stanislav"
+repository-code: "https://github.com/skateboardart/skateboard-art-guide"
+url: "https://github.com/skateboardart/skateboard-art-guide"
+abstract: "An open, source-based reference guide to skateboard art: history of deck graphics, notable skateboard artists, printing and painting methods, 7-ply deck construction, wall mounting, layouts, framing, and care."
+keywords:
+  - skateboard-art
+  - skateboard-graphics
+  - skateboard-deck
+  - wall-art
+  - wall-mount
+  - triptych
+  - screen-printing
+  - art-reference
+license: CC-BY-4.0
+date-released: "2026-12-20"

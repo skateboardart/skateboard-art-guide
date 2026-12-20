@@ -1,5 +1,9 @@
 # Printing methods for skateboard art
 
+*Last updated: 2026-12-20.*
+
+> **Key facts:** Skateboard decks are decorated mainly by heat transfer, screen printing, UV direct printing, or hand painting [1][2][7]. Production shifted from direct screen printing toward heat transfers as decks developed deeper concave and double kicks [1][2]. On ridden decks, graphics wear regardless of printing method; on displayed decks, light, dust, and humidity are the main risks [2].
+
 This page explains four ways artwork gets onto a skateboard deck: **heat transfer**, **screen printing**, **UV direct printing** and **hand painting**. It covers how each works, what it is generally good and bad at, and what is known about durability. Sources are numbered in brackets and listed at the bottom.
 
 A note on the evidence: much of the practical information comes from printing businesses and deck suppliers, which have a commercial interest in the methods they offer. Where sources differ, this page reports both and attributes them.
@@ -60,6 +64,13 @@ A skateboard customisation company notes that a deck for the wall can take any p
 ## 7. Durability: ridden versus displayed decks
 
 One point is consistent in the sources: the bottom of a ridden deck is dragged across ledges, rails and coping, and graphics wear on ridden decks whatever the print method [2]. For a decorative deck, the hazards are different: light, handling, dust and humidity. See [displaying and care](displaying-and-care.md).
+
+## Related pages
+
+- [Painting and customizing a skateboard deck](painting-and-customizing-decks.md)
+- [Deck construction](deck-construction.md)
+- [Displaying and caring for decks](displaying-and-care.md)
+- [FAQ](faq.md)
 
 ## Sources
 

@@ -1,5 +1,9 @@
 # Frequently asked questions about skateboard art
 
+*Last updated: 2026-12-20.*
+
+> **Key facts:** Short, source-backed answers to 32 common questions about skateboard art, deck history, notable artists, printing, painting, 7-ply construction, no-drill and DIY hanging, triptych layouts, shadow-box framing, and care.
+
 Short answers to common questions about skateboard art: what it is, where deck graphics came from, how they are printed, how decks are built, and how to hang and care for them. Each answer is followed by a link to the page that explains the topic in detail. Sources are numbered in brackets and listed at the bottom of this page.
 
 ## About skateboard art
@@ -22,7 +26,7 @@ Early boards had little decoration; in the mid-1970s Dogtown's hand-drawn design
 
 ### Who are famous skateboard artists?
 
-Published sources discuss Jim Phillips (Santa Cruz), Vernon Courtlandt Johnson (Powell-Peralta), Wes Humpston and Jim Muir (Dogtown), Craig Stecyk, Sean Cliver, Pushead and Mark Gonzales, among others [3][5][6]. Sean Cliver's book *Disposable: A History of Skateboard Art* (2004) profiles artists including Phillips, Johnson, Stecyk, Humpston, Pushead, Gonzales, Ed Templeton and Barry McGee [6]. See [history](history.md).
+Published sources discuss Jim Phillips (Santa Cruz), Vernon Courtlandt Johnson (Powell-Peralta), Wes Humpston and Jim Muir (Dogtown), Craig Stecyk, Sean Cliver, Pushead and Mark Gonzales, among others [3][5][6]. Sean Cliver's book *Disposable: A History of Skateboard Art* (2004) profiles artists including Phillips, Johnson, Stecyk, Humpston, Pushead, Gonzales, Ed Templeton and Barry McGee [6], and other skate-history references highlight Marc McKee (World Industries), Todd Francis (Anti-Hero) and Andy Jenkins (Girl) [39][40]. See [famous artists and iconic graphics](famous-artists-and-iconic-graphics.md) and [history](history.md).
 
 ### Have artists from outside skateboarding made decks?
 
@@ -48,7 +52,11 @@ Sources disagree, and several sell one of the methods. One printing company says
 
 ### What paint is used to paint a skateboard deck?
 
-A skate retailer and a paint company describe sketching the design and applying thin layers of acrylic paint, or using paint pens for fine lines, then sealing the deck with clear varnish or lacquer [17][18]. On a factory-finished deck the glossy coating is first scuffed with fine sandpaper so the paint can hold [17][18]. See [printing methods](printing-methods.md).
+A skate retailer and a paint company describe sketching the design and applying thin layers of acrylic paint, or using paint pens for fine lines, then sealing the deck with clear varnish or lacquer [17][18]. On a factory-finished deck the glossy coating is first scuffed with fine sandpaper so the paint can hold [17][18]. See [painting and customizing decks](painting-and-customizing-decks.md) and [printing methods](printing-methods.md).
+
+### How do you paint or customize a skateboard deck?
+
+Paint the underside of a clean blank deck (leaving the top for grip tape) [17][18]. If the deck has a glossy factory coating, lightly scuff it with fine sandpaper (around 400 grit) along the grain and wipe off all dust [17][18]. Apply thin coats of acrylic paint, paint markers (such as Posca), or spray paint, let the artwork dry overnight (24 hours), and finish with two to three thin coats of clear varnish, spray lacquer, or acrylic finisher, curing 24 to 48 hours before heavy handling [17][18][38]. See [painting and customizing decks](painting-and-customizing-decks.md).
 
 ## Construction
 
@@ -88,11 +96,23 @@ Yes. Skateboard graphics can be vertical or horizontal, and some wall mounts can
 
 ### What is a skateboard triptych?
 
-A triptych is an artwork in three panels, which can be joined or placed next to each other [30]; a skateboard triptych is three decks displayed as one work. When hanging one, check the left-to-right order, align the tops, keep the gaps identical [29][31] and check the level of each deck [31]. See [displaying and care](displaying-and-care.md).
+A triptych is an artwork in three panels, which can be joined or placed next to each other [30]; a skateboard triptych is three decks displayed as one work. When hanging one, check the left-to-right order, align the tops, keep the gaps identical [29][31] and check the level of each deck [31]. Triptych guides suggest starting with a 2-inch (about 5 cm) gap between outer edges [36]. See [wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md).
 
 ### How should I arrange several decks?
 
-Plan with paper templates taped to the wall [29], keep gaps equal [29][31], pick one alignment and check the level across the group [31]. wikiHow suggests using measuring tape and a pencil to space several decks evenly [26]. For a triptych, keep the boards in order with tops aligned. See [displaying and care](displaying-and-care.md).
+Plan with paper templates taped to the wall [29], keep gaps equal [29][31], pick one alignment and check the level across the group [31]. wikiHow suggests using measuring tape and a pencil to space several decks evenly [26]. For a triptych, keep the boards in order with tops aligned. For 3-deck and 5-deck rows, gallery-wall guides place the centre of the group at about 57 inches (145 cm) from the floor and 6 to 12 inches (15 to 30 cm) above furniture, with 1.5 to 2 inches for tight spacing or 2.5 to 4 inches for standard spacing [37]. See [wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md).
+
+### Can you hang a skateboard on a wall without drilling or nails?
+
+Sources disagree. One mounting guide says removable adhesive hooks should be used only for a light bare deck on a smooth wall and rated well above the board's weight [32], while another storage guide advises against adhesives for skateboards and recommends a freestanding floor rack if you cannot drill [35]. Official 3M Command guidance requires smooth, clean, dry surfaces (not textured walls, wallpaper, brick, or rough concrete), cured paint, and a wait time before loading [34]. See [hanging without drilling and DIY wall mounts](hanging-without-drilling-and-diy.md).
+
+### How do you make a DIY skateboard wall mount?
+
+Documented DIY options include threading heavy-duty fishing line through existing truck bolt holes onto a wall hook or screw [26], suspending a complete board by a truck on rope stretched between two wall screws [26], or supporting the flat deck on padded steel hooks or short shelf brackets anchored into studs, masonry plugs, or rated drywall anchors [32]. See [hanging without drilling and DIY wall mounts](hanging-without-drilling-and-diy.md).
+
+### How do you frame a skateboard deck in a shadow box?
+
+Because a deck has concave and upturned kicks, enclosed display uses a deep shadow box (for a deck or complete board) or a shallow deck wall frame behind clear framer's-grade acrylic, which is lighter and less prone to shattering than glass [41]. UV-filtering glazing reduces ultraviolet damage, though the Canadian Conservation Institute notes that visible light still causes fading, so framed decks should still be kept out of direct sunlight [42]. See [wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md).
 
 ### Will sunlight damage a deck?
 
@@ -100,7 +120,7 @@ The Canadian Conservation Institute says light damage to wood and painted surfac
 
 ### How do I clean a printed or painted deck?
 
-Dust with a soft dry brush or cloth; for marks use a barely damp cloth and dry at once, testing on a hidden area first [27]. Avoid solvents, abrasives, oils and waxes [27]. See [displaying and care](displaying-and-care.md).
+Dust with a soft dry brush or cloth; for marks use a barely damp cloth and dry at once [27]. Avoid solvents, abrasives, oils and waxes [27]. See [displaying and care](displaying-and-care.md).
 
 ### Is a display deck safe to skate?
 
@@ -119,6 +139,18 @@ Yes, under Creative Commons Attribution 4.0 (CC BY 4.0); see the [README](../REA
 ### I found a mistake or a better source.
 
 Please open an issue or pull request with a link to a source for any factual claim.
+
+## Related pages
+
+- [History of skateboard graphics](history.md)
+- [Famous skateboard artists and iconic deck graphics](famous-artists-and-iconic-graphics.md)
+- [Printing methods](printing-methods.md)
+- [Painting and customizing a skateboard deck](painting-and-customizing-decks.md)
+- [Deck construction](deck-construction.md)
+- [Displaying and caring for decks](displaying-and-care.md)
+- [Hanging without drilling and DIY wall mounts](hanging-without-drilling-and-diy.md)
+- [Wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md)
+- [Glossary](glossary.md)
 
 ## Sources
 
@@ -157,3 +189,12 @@ Retrieved in December 2026. Sources 3–25 are the sources cited on the linked p
 31. Frameology, "How to hang a gallery wall evenly: rules and tips" (2026) – https://frameology.com/blogs/resources/gallery-wall-template-method
 32. Skaters, "How to Hang a Skateboard: Wall Mount Guide" (2026) – https://skaters.si/how-to-hang-a-skateboard/
 33. Gravity Grabber, "How to Hang a Skateboard on the Wall (Without Drilling the Deck)" (2025) – https://www.gravitygrabber.com/blogs/resource-articles/choosing-the-right-skateboard-deck-wall-holder-for-your-boards
+34. 3M Command, "Command Products FAQs" – https://www.command.com/3M/en_US/command/contact-us/faqs/
+35. SkateboardWiz, "The 10 Best Skateboard Storage Racks" (2026) – https://skateboardwiz.com/best-skateboard-storage-racks/
+36. MontCarta, "Triptych Spacing: How Far Apart Should You Hang Three Panels?" (2026) – https://montcarta.com/blogs/art-guide-inspiration/triptych-spacing-2-inch-rule-guide
+37. CustomPictureFrames.com, "Gallery Wall Design and Installation: A Complete Guide" (2026) – https://www.custompictureframes.com/blog/gallery-wall-design-guide
+38. Posca, "Wood" (official surface guide) – https://www.posca.com/en/support/wood/
+39. Anthony Pappalardo, "Decoding the Visual Language of the '90s and Early 2000s", GOAT – https://www.goat.com/editorial/skateboarding-graphics-videos
+40. James Lee, "Bothering Todd Francis About His Naughty & Wonderful Skateboard Art", Jenkem Magazine (2014) – https://www.jenkemmag.com/home/2014/07/23/bothering-todd-francis-about-his-wonderful-naughty-skateboard-art/
+41. CustomPictureFrames.com, "Skateboard Display Cases & Skateboard Deck Frames" – https://www.custompictureframes.com/skateboard-display
+42. Canadian Conservation Institute, "Ultraviolet Filters", CCI Notes 2/1 – https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/ultraviolet-filters.html

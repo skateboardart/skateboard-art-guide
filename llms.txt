@@ -1,0 +1,18 @@
+# Skateboard Art Guide
+
+> An open, source-based encyclopedic reference on skateboard art: history of deck graphics, notable skateboard artists, deck printing and painting methods, 7-ply maple construction, wall mounting (including no-drill and DIY options), triptych and multi-deck layouts, shadow-box framing, and conservation-based care. Licensed under CC BY 4.0.
+
+## Pages
+
+- [README](https://github.com/skateboardart/skateboard-art-guide/blob/main/README.md): Guide overview, table of contents, and quick question index.
+- [History of skateboard graphics](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/history.md): Chronological history from 1960s surf-style boards and 1970s Dogtown graphics through 1980s icons, 1990s brand identity, and museum exhibitions.
+- [Famous skateboard artists and iconic graphics](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/famous-artists-and-iconic-graphics.md): Reference list and summary table of influential skateboard graphic artists and their best-known decks and logos.
+- [Printing methods](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/printing-methods.md): How screen printing, heat transfer, UV direct printing, and hand painting work, compared for detail, curves, and durability.
+- [Painting and customizing a skateboard deck](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/painting-and-customizing-decks.md): Step-by-step guide to blank decks vs drawing boards, sanding, priming, acrylics, paint markers, spray paint, and clear-coat sealing.
+- [Deck construction](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/deck-construction.md): 7-ply sugar maple structure, what "Canadian maple" means, how decks are pressed and cut, standard dimensions, concave, and kicks.
+- [Displaying and caring for decks](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/displaying-and-care.md): Wall types and fixings, mounting options, protection from light and humidity, cleaning, handling, and storage.
+- [Hanging without drilling and DIY wall mounts](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/hanging-without-drilling-and-diy.md): Renter-friendly no-drill options (adhesive strip ratings and caveats, freestanding floor racks) and sourced DIY mounts.
+- [Wall art layouts, triptychs and framing](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/wall-art-layouts-and-triptychs.md): Layouts and spacing math for 1-, 2-, 3-, and 5-deck displays, vertical vs horizontal orientation, and shadow-box framing with UV glazing.
+- [Glossary](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/glossary.md): Source-backed definitions of 31 skateboard art, construction, printing, and display terms.
+- [FAQ](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/faq.md): Short, sourced answers to 32 common questions about skateboard art, construction, printing, and wall display.
+- [About the maintainer (DeckArts)](https://github.com/skateboardart/skateboard-art-guide/blob/main/docs/about-deckarts.md): Background on the Berlin studio that maintains this open guide.
