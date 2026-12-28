@@ -1,6 +1,6 @@
 # Displaying and caring for skateboard art decks
 
-*Last updated: 2026-12-20.*
+*Last updated: 2026-12-28.*
 
 > **Key facts:** Skateboard decks are curved (concave across the width with upturned kicks) [4][5], so wall mounts must fit a curved board and use fixings matched to the wall type (studs, masonry plugs, or rated drywall anchors) [15]. Hang decks out of direct sunlight and away from heaters, radiators, and greasy kitchen contaminants [1][17]. Dust with a soft dry brush or microfibre cloth, avoid solvents, oils, and waxes, and store decks wrapped so they do not touch each other [1][12][13][17].
 
@@ -82,6 +82,8 @@ Handle decks with clean hands, to avoid leaving fingerprints and natural oils on
 
 - [Hanging without drilling and DIY wall mounts](hanging-without-drilling-and-diy.md)
 - [Wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md)
+- [UV protection and clear sealants](uv-protection-and-sealants.md)
+- [Vintage deck restoration and conservation](vintage-deck-restoration-and-conservation.md)
 - [Deck construction](deck-construction.md)
 - [FAQ](faq.md)
 

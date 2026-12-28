@@ -1,6 +1,6 @@
 # Painting and customizing a skateboard deck
 
-*Last updated: 2026-12-20.*
+*Last updated: 2026-12-28.*
 
 > **Key facts:** Artwork goes on the underside of the deck because the top takes grip tape [1][2][3]. Raw blank maple decks are the easiest surface to paint; pre-finished or lacquered decks need light sanding (around 400 grit) with the grain to dull the gloss so paint adheres [1][2]. Primer (gesso) is optional for opaque acrylics on bare wood, while transparent glazes benefit from gloss medium first to prevent wood discoloration [3]. Common media include acrylic paints, acrylic paint markers (such as Posca), and spray paint, finished with two to three thin coats of clear sealer [1][2][3][4].
 
@@ -64,6 +64,7 @@ Unsealed paint chips and scuffs easily [1].
 
 - [Printing methods](printing-methods.md)
 - [Deck construction](deck-construction.md)
+- [UV protection and clear sealants](uv-protection-and-sealants.md)
 - [Displaying and caring for decks](displaying-and-care.md)
 - [FAQ](faq.md)
 

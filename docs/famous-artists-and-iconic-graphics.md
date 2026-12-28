@@ -1,6 +1,6 @@
 # Famous skateboard artists and iconic deck graphics
 
-*Last updated: 2026-12-20.*
+*Last updated: 2026-12-28.*
 
 > **Key facts:** Skateboard graphic art developed from the 1970s Dogtown Cross (Craig Stecyk III and Wes Humpston) [1][2] into the illustrated 1980s icons of Jim Phillips (Santa Cruz *Screaming Hand*, 1985) [3][4] and Vernon Courtlandt Johnson (Powell-Peralta *Skull and Sword*) [5][6], followed by the satirical, rider-driven 1990s graphics of Mark Gonzales, Marc McKee, Sean Cliver, Ed Templeton, Todd Francis and Andy Jenkins [2][7][8][9][10][11][12].
 
@@ -66,6 +66,7 @@ Andy Jenkins helped shape the visual language of 1990s and 2000s skateboarding t
 
 - [History of skateboard graphics](history.md)
 - [Printing methods](printing-methods.md)
+- [Collecting, auctions and authentication](collecting-auctions-and-authentication.md)
 - [Wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md)
 - [FAQ](faq.md)
 

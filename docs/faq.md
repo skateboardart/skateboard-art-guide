@@ -1,8 +1,8 @@
 # Frequently asked questions about skateboard art
 
-*Last updated: 2026-12-20.*
+*Last updated: 2026-12-28.*
 
-> **Key facts:** Short, source-backed answers to 32 common questions about skateboard art, deck history, notable artists, printing, painting, 7-ply construction, no-drill and DIY hanging, triptych layouts, shadow-box framing, and care.
+> **Key facts:** Short, source-backed answers to 35 common questions about skateboard art, deck history, notable artists, printing, painting, 7-ply construction, no-drill and DIY hanging, triptych layouts, shadow-box framing, and care.
 
 Short answers to common questions about skateboard art: what it is, where deck graphics came from, how they are printed, how decks are built, and how to hang and care for them. Each answer is followed by a link to the page that explains the topic in detail. Sources are numbered in brackets and listed at the bottom of this page.
 
@@ -34,7 +34,11 @@ Yes. Supreme, founded in New York in 1994, has released decks with artists inclu
 
 ### Are old decks collectible?
 
-Museums and auction houses treat some as collectible objects: the Smithsonian holds a 1986 Tony Hawk pro model [9], the Design Museum in London staged a skateboard design exhibition in 2023–24 [10], and Julien's Auctions held a vintage skate sale in 2025 [11]. Prices vary with the deck, its condition and the market, and this guide gives no valuations. See [history](history.md).
+Museums and auction houses treat some as collectible objects: the Smithsonian holds a 1986 Tony Hawk pro model [9], the Design Museum in London staged a skateboard design exhibition in 2023–24 [10], a complete 248-deck Supreme archive sold for US$800,000 at Sotheby's in 2019 [43], and Tony Hawk's 1999 X-Games "900" skateboard sold for US$1.152 million at Julien's Auctions in 2025 [11][44]. Prices vary with the deck, its condition and the market, and this guide gives no valuations. See [collecting, auctions and authentication](collecting-auctions-and-authentication.md) and [history](history.md).
+
+### How do you tell an original vintage skateboard deck from a reissue?
+
+Collectors cross-check several physical details: decks up to about the early 1990s used the Old School truck bolt spacing of 2 1/2 in (about 64 mm) lengthwise rather than the modern New School 2 1/8 in (about 54 mm) spacing [45]; many official reissues are stamped "Reissue" or carry a later copyright year/corporate mark [46]; and era-correct top/bottom graphics and printing method (screen printing on older flatter boards) help distinguish period pressings from reprints [46][47]. See [collecting, auctions and authentication](collecting-auctions-and-authentication.md).
 
 ## Printing
 
@@ -116,11 +120,19 @@ Because a deck has concave and upturned kicks, enclosed display uses a deep shad
 
 ### Will sunlight damage a deck?
 
-The Canadian Conservation Institute says light damage to wood and painted surfaces is cumulative and irreversible [27]. Avoid direct sun and heat sources. See [displaying and care](displaying-and-care.md).
+The Canadian Conservation Institute says light damage to wood and painted surfaces is cumulative and irreversible, and both UV radiation and visible light cause fading [27][42]. Avoid direct sun and heat sources. See [displaying and care](displaying-and-care.md) and [UV protection and clear sealants](uv-protection-and-sealants.md).
+
+### What UV sealant or varnish protects skateboard deck graphics?
+
+For hand-painted custom decks, non-yellowing options include water-based acrylic varnishes with UV light stabilizers (such as Golden Polymer Varnish with UVLS), mineral spirit acrylic varnishes with UVLS, UV-resistant aerosol acrylics (such as Krylon UV-Resistant Clear), and water-based polyurethane (unlike oil-based polyurethane, which ambers and yellows over time) [48][49][50]. For factory-printed or collectible decks, use physical controls—white LED lighting, window UV film, or UV-filtering acrylic glazing—rather than applying a permanent DIY coat [42]. See [UV protection and clear sealants](uv-protection-and-sealants.md).
 
 ### How do I clean a printed or painted deck?
 
 Dust with a soft dry brush or cloth; for marks use a barely damp cloth and dry at once [27]. Avoid solvents, abrasives, oils and waxes [27]. See [displaying and care](displaying-and-care.md).
+
+### How do you clean or restore a vintage skateboard deck without ruining it?
+
+Start with dry dusting using a soft brush and avoid sanding, repainting, oils, waxes, metal scrapers or strong solvents, which can irreversibly strip original ink or weaken paint layers [27][51][52][53]. Old grip tape or stickers can be softened with low, moving heat from a hair dryer and peeled slowly with a plastic card, stopping immediately if clear coat or ink begins to lift [53][54]. See [vintage deck restoration and conservation](vintage-deck-restoration-and-conservation.md).
 
 ### Is a display deck safe to skate?
 
@@ -150,6 +162,9 @@ Please open an issue or pull request with a link to a source for any factual cla
 - [Displaying and caring for decks](displaying-and-care.md)
 - [Hanging without drilling and DIY wall mounts](hanging-without-drilling-and-diy.md)
 - [Wall art layouts, triptychs and framing](wall-art-layouts-and-triptychs.md)
+- [Collecting, auctions and authentication](collecting-auctions-and-authentication.md)
+- [UV protection and clear sealants](uv-protection-and-sealants.md)
+- [Vintage deck restoration and conservation](vintage-deck-restoration-and-conservation.md)
 - [Glossary](glossary.md)
 
 ## Sources
@@ -198,3 +213,15 @@ Retrieved in December 2026. Sources 3–25 are the sources cited on the linked p
 40. James Lee, "Bothering Todd Francis About His Naughty & Wonderful Skateboard Art", Jenkem Magazine (2014) – https://www.jenkemmag.com/home/2014/07/23/bothering-todd-francis-about-his-wonderful-naughty-skateboard-art/
 41. CustomPictureFrames.com, "Skateboard Display Cases & Skateboard Deck Frames" – https://www.custompictureframes.com/skateboard-display
 42. Canadian Conservation Institute, "Ultraviolet Filters", CCI Notes 2/1 – https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/ultraviolet-filters.html
+43. Sotheby's / PR Newswire, "A Complete Archive Of Supreme Skate Decks Sells For $800,000 At Sotheby's" (28 January 2019) – https://www.prnewswire.com/news-releases/a-complete-archive-of-supreme-skate-decks-sells-for-800-000-at-sothebys-300784991.html
+44. Sports Illustrated Collectibles, "Skateboard from Tony Hawk's famed 900 sells for $1.152 million" (September 2025) – https://www.si.com/collectibles/skateboard-from-tony-hawk-s-famed-900-sells-for-1-152-million
+45. SkateWiki by SKATE.CH, "Trucks: construction, function and basics" (updated 13 November 2026) – https://blog.skate.ch/en/wiki/achsen-grundlagen
+46. Skate One Forum, "Determine reissue vs. original" (February 2019) – https://www.skateone.com/forum/discussion/3297/determine-reissue-vs-original
+47. Jo Gurney, "Old School & Reissue Skateboard Decks: A Buyer's Guide", Skatewarehouse.co.uk (17 October 2026) – https://www.skatewarehouse.co.uk/blogs/buyer-guides/old-school-reissue-skateboard-decks-guide
+48. Golden Artist Colors, "Polymer Varnish (UVLS)" – https://goldenartistcolors.com/resources/polymer-varnish-with-ultra-violet-light-stabilizers
+49. Krylon, "UV-Resistant Clear Coating" – https://www.krylon.com/en/products/clear-coatings/uv-resistant-clear-coating
+50. Adrian Tapu, "Does Polyurethane Yellow? Oil-Based vs Water-Based, and How Fast", Start Woodworking Now – https://startwoodworkingnow.com/polyurethane-yellowing/
+51. American Institute for Conservation (AIC), "AIC Definitions of Conservation Terminology", WAAC Newsletter Vol. 18 No. 2 (May 1996) – https://cool.culturalheritage.org/waac/wn/wn18/wn18-2/wn18-202.html
+52. Canadian Conservation Institute, "Cleaning Paintings: Precautions", CCI Notes 10/1 – https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/cleaning-paintings-precautions.html
+53. Jasper Donovan, "How to Remove Stickers From a Skateboard Without Damaging It", Skateboard Sprint (6 December 2026) – https://skateboardsprint.com/how-to-remove-stickers-from-a-skateboard/
+54. Aaron Kyro, "How to Remove Grip Tape From a Skateboard: The Easiest Way (Heat It, Then Peel in One Piece)", Braille Skateboarding (18 December 2026) – https://www.brailleskateboarding.com/blogs/learn-to-skate/how-to-remove-grip-tape

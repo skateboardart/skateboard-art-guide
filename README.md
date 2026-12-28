@@ -4,7 +4,7 @@ An open, source-based reference on skateboard art: where deck graphics came from
 
 The guide is written in a neutral, encyclopedic style. Factual claims are tied to published sources, listed at the bottom of each page. Where sources disagree, the pages say so. Claims that could not be checked against a source were left out.
 
-*Last updated: 2026-12-20.*
+*Last updated: 2026-12-28.*
 
 ## Table of contents
 
@@ -16,9 +16,12 @@ The guide is written in a neutral, encyclopedic style. Factual claims are tied t
 6. [Displaying and caring for decks](docs/displaying-and-care.md): walls and fixings, mounting types, protection from light and humidity, cleaning, handling and storage.
 7. [Hanging without drilling and DIY wall mounts](docs/hanging-without-drilling-and-diy.md): renter-friendly no-drill options (adhesive strips with manufacturer limits, freestanding floor racks), plus sourced DIY mounts (fishing line, rope, padded brackets, edge holders).
 8. [Wall art layouts, triptychs and framing](docs/wall-art-layouts-and-triptychs.md): single decks, diptychs, triptychs and 5-deck rows, vertical vs horizontal orientation, spacing math, and shadow-box framing with UV glazing.
-9. [Glossary](docs/glossary.md): terms from *blank deck* to *wheelbase*.
-10. [FAQ](docs/faq.md): short, sourced answers to 32 common questions, linked to the detailed pages.
-11. [About DeckArts](docs/about-deckarts.md): who maintains this guide.
+9. [Collecting, auctions and authentication](docs/collecting-auctions-and-authentication.md): what drives collector value, notable auction sales and museum exhibitions, and how to distinguish original pressings from official reissues and modern retro decks.
+10. [UV protection and clear sealants](docs/uv-protection-and-sealants.md): how UV and visible light fade deck graphics and maple wood, comparing UVLS acrylic varnishes, UV aerosols and polyurethanes, plus window films, LEDs and UV-filtering glazing.
+11. [Vintage deck restoration and conservation](docs/vintage-deck-restoration-and-conservation.md): conservation vs restoration principles, safe dry and damp cleaning, removing old grip tape and stickers without lifting ink, and handling humidity, warping and damage.
+12. [Glossary](docs/glossary.md): terms from *blank deck* to *wheelbase*.
+13. [FAQ](docs/faq.md): short, sourced answers to 35 common questions, linked to the detailed pages.
+14. [About DeckArts](docs/about-deckarts.md): who maintains this guide.
 
 ## Questions answered
 
@@ -36,6 +39,9 @@ The guide is written in a neutral, encyclopedic style. Factual claims are tied t
 | How do you arrange a triptych or 5-deck set? | [Wall art layouts & triptychs](docs/wall-art-layouts-and-triptychs.md#4-quick-reference-layout-dimensions-arithmetic-example) |
 | How do you frame a deck in a shadow box? | [Shadow boxes & UV glazing](docs/wall-art-layouts-and-triptychs.md#5-framing-a-skateboard-deck-and-shadow-boxes) |
 | How do you clean and care for a deck? | [Displaying and care: Cleaning](docs/displaying-and-care.md#7-cleaning) |
+| How do you tell an original vintage deck from a reissue? | [Collecting, auctions & authentication](docs/collecting-auctions-and-authentication.md#4-how-do-collectors-authenticate-an-older-deck) · [FAQ](docs/faq.md#how-do-you-tell-an-original-vintage-skateboard-deck-from-a-reissue) |
+| What UV sealant or varnish protects skateboard graphics? | [UV protection & clear sealants](docs/uv-protection-and-sealants.md#4-quick-reference-comparison-of-uv-and-sealant-options) · [FAQ](docs/faq.md#what-uv-sealant-or-varnish-protects-skateboard-deck-graphics) |
+| How do you clean or restore a vintage skateboard deck? | [Vintage deck restoration & conservation](docs/vintage-deck-restoration-and-conservation.md#5-quick-reference-safe-vs-risky-actions-on-vintage-decks) · [FAQ](docs/faq.md#how-do-you-clean-or-restore-a-vintage-skateboard-deck-without-ruining-it) |
 
 ## Maintained by
 
