@@ -50,6 +50,10 @@ Graphics are usually applied to the finished, shaped deck by one of four main me
 
 In screen printing, ink is pushed through a stencilled mesh directly onto the deck, with one screen per colour [15]. In heat transfer, the ink is first printed onto a carrier sheet, which is then pressed onto the deck with a heated roller [12][14]. Heat transfer follows concave and kicks, while a deck supplier says direct screen printing is restricted in print area by the curved deck [13][16]. On durability the sources disagree, and several sell one of the methods [12][16]. See [printing methods](printing-methods.md).
 
+### What size should skateboard deck artwork be?
+
+It depends on the printer, so use the template of the printer that will print the deck. Printers ask for a full-bleed rectangle rather than a deck-shaped file, with important elements kept inside a safe area [55][56]. Published examples include 9 × 34 in at 300 dpi for standard decks up to 8.5 in wide [55] and 9 × 33 in for decks below 8.625 in wide [56]; another printer uses a 215.9 × 827.5 mm page and adds the bleed itself [57]. The eight truck holes show through the print even on a wall deck [57]. See [designing deck graphics](designing-deck-graphics-templates-and-file-specs.md).
+
 ### Which printing method lasts longest?
 
 Sources disagree, and several sell one of the methods. One printing company says screen printing is more durable than heat transfer [12]; a supplier says digitally printed transfers adhere as well as screen prints [16]. The sources agree that graphics on ridden decks wear whatever the method [13]. For a deck on a wall, light, handling and humidity matter more. See [printing methods](printing-methods.md) and [displaying and care](displaying-and-care.md).
@@ -158,6 +162,7 @@ Please open an issue or pull request with a link to a source for any factual cla
 - [Famous skateboard artists and iconic deck graphics](famous-artists-and-iconic-graphics.md)
 - [Printing methods](printing-methods.md)
 - [Painting and customizing a skateboard deck](painting-and-customizing-decks.md)
+- [Designing deck graphics: templates and file specs](designing-deck-graphics-templates-and-file-specs.md)
 - [Deck construction](deck-construction.md)
 - [Displaying and caring for decks](displaying-and-care.md)
 - [Hanging without drilling and DIY wall mounts](hanging-without-drilling-and-diy.md)
@@ -225,3 +230,6 @@ Retrieved in December 2026. Sources 3–25 are the sources cited on the linked p
 52. Canadian Conservation Institute, "Cleaning Paintings: Precautions", CCI Notes 10/1 – https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/cleaning-paintings-precautions.html
 53. Jasper Donovan, "How to Remove Stickers From a Skateboard Without Damaging It", Skateboard Sprint (6 December 2026) – https://skateboardsprint.com/how-to-remove-stickers-from-a-skateboard/
 54. Aaron Kyro, "How to Remove Grip Tape From a Skateboard: The Easiest Way (Heat It, Then Peel in One Piece)", Braille Skateboarding (18 December 2026) – https://www.brailleskateboarding.com/blogs/learn-to-skate/how-to-remove-grip-tape
+55. Point Distribution, "Templates" – https://pointdistribution.com/skateboard_artwork_templates/
+56. Your Custom Skateboard, "Design Tips – Custom Skateboard Printing" – https://www.yourcustomskateboard.co.uk/pages/design-tips
+57. Skateboard Personalizado, "Skateboard Deck Template: Sizes, Truck Holes and File Specs" (23 September 2026) – https://skateboardpersonalizado.com/en/blog/skateboard-deck-template

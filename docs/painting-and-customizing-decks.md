@@ -63,6 +63,7 @@ Unsealed paint chips and scuffs easily [1].
 ## Related pages
 
 - [Printing methods](printing-methods.md)
+- [Designing deck graphics: templates and file specs](designing-deck-graphics-templates-and-file-specs.md)
 - [Deck construction](deck-construction.md)
 - [UV protection and clear sealants](uv-protection-and-sealants.md)
 - [Displaying and caring for decks](displaying-and-care.md)

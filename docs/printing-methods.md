@@ -67,6 +67,7 @@ One point is consistent in the sources: the bottom of a ridden deck is dragged a
 
 ## Related pages
 
+- [Designing deck graphics: templates and file specs](designing-deck-graphics-templates-and-file-specs.md)
 - [Painting and customizing a skateboard deck](painting-and-customizing-decks.md)
 - [Deck construction](deck-construction.md)
 - [Displaying and caring for decks](displaying-and-care.md)

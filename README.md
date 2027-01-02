@@ -4,7 +4,7 @@ An open, source-based reference on skateboard art: where deck graphics came from
 
 The guide is written in a neutral, encyclopedic style. Factual claims are tied to published sources, listed at the bottom of each page. Where sources disagree, the pages say so. Claims that could not be checked against a source were left out.
 
-*Last updated: 2026-12-28.*
+*Last updated: 2027-01-01.*
 
 ## Table of contents
 
@@ -12,16 +12,17 @@ The guide is written in a neutral, encyclopedic style. Factual claims are tied t
 2. [Famous skateboard artists and iconic graphics](docs/famous-artists-and-iconic-graphics.md): encyclopedic reference to notable skateboard graphic artists (including Jim Phillips, Vernon Courtlandt Johnson, Wes Humpston, Mark Gonzales, Marc McKee, Sean Cliver, Ed Templeton, Todd Francis and Andy Jenkins) and their best-known deck graphics.
 3. [Printing methods](docs/printing-methods.md): how heat transfer, screen printing, UV direct printing and hand painting work, what each is good and bad at, and what sources say about durability.
 4. [Painting and customizing a skateboard deck](docs/painting-and-customizing-decks.md): step-by-step reference on choosing a blank deck or drawing board, sanding, priming, acrylics, paint markers (such as Posca), spray paint, and clear-coat sealing.
-5. [Deck construction](docs/deck-construction.md): the seven-ply structure, sugar maple and alternatives, what "Canadian maple" does and does not tell you, how decks are pressed, typical sizes, and how concave and shape are described.
-6. [Displaying and caring for decks](docs/displaying-and-care.md): walls and fixings, mounting types, protection from light and humidity, cleaning, handling and storage.
-7. [Hanging without drilling and DIY wall mounts](docs/hanging-without-drilling-and-diy.md): renter-friendly no-drill options (adhesive strips with manufacturer limits, freestanding floor racks), plus sourced DIY mounts (fishing line, rope, padded brackets, edge holders).
-8. [Wall art layouts, triptychs and framing](docs/wall-art-layouts-and-triptychs.md): single decks, diptychs, triptychs and 5-deck rows, vertical vs horizontal orientation, spacing math, and shadow-box framing with UV glazing.
-9. [Collecting, auctions and authentication](docs/collecting-auctions-and-authentication.md): what drives collector value, notable auction sales and museum exhibitions, and how to distinguish original pressings from official reissues and modern retro decks.
-10. [UV protection and clear sealants](docs/uv-protection-and-sealants.md): how UV and visible light fade deck graphics and maple wood, comparing UVLS acrylic varnishes, UV aerosols and polyurethanes, plus window films, LEDs and UV-filtering glazing.
-11. [Vintage deck restoration and conservation](docs/vintage-deck-restoration-and-conservation.md): conservation vs restoration principles, safe dry and damp cleaning, removing old grip tape and stickers without lifting ink, and handling humidity, warping and damage.
-12. [Glossary](docs/glossary.md): terms from *blank deck* to *wheelbase*.
-13. [FAQ](docs/faq.md): short, sourced answers to 35 common questions, linked to the detailed pages.
-14. [About DeckArts](docs/about-deckarts.md): who maintains this guide.
+5. [Designing deck graphics: templates and file specs](docs/designing-deck-graphics-templates-and-file-specs.md): deck templates, full bleed and safe areas, truck-hole placement, resolution, colour mode and file formats for printed deck artwork, with the differences between printers' published specifications.
+6. [Deck construction](docs/deck-construction.md): the seven-ply structure, sugar maple and alternatives, what "Canadian maple" does and does not tell you, how decks are pressed, typical sizes, and how concave and shape are described.
+7. [Displaying and caring for decks](docs/displaying-and-care.md): walls and fixings, mounting types, protection from light and humidity, cleaning, handling and storage.
+8. [Hanging without drilling and DIY wall mounts](docs/hanging-without-drilling-and-diy.md): renter-friendly no-drill options (adhesive strips with manufacturer limits, freestanding floor racks), plus sourced DIY mounts (fishing line, rope, padded brackets, edge holders).
+9. [Wall art layouts, triptychs and framing](docs/wall-art-layouts-and-triptychs.md): single decks, diptychs, triptychs and 5-deck rows, vertical vs horizontal orientation, spacing math, and shadow-box framing with UV glazing.
+10. [Collecting, auctions and authentication](docs/collecting-auctions-and-authentication.md): what drives collector value, notable auction sales and museum exhibitions, and how to distinguish original pressings from official reissues and modern retro decks.
+11. [UV protection and clear sealants](docs/uv-protection-and-sealants.md): how UV and visible light fade deck graphics and maple wood, comparing UVLS acrylic varnishes, UV aerosols and polyurethanes, plus window films, LEDs and UV-filtering glazing.
+12. [Vintage deck restoration and conservation](docs/vintage-deck-restoration-and-conservation.md): conservation vs restoration principles, safe dry and damp cleaning, removing old grip tape and stickers without lifting ink, and handling humidity, warping and damage.
+13. [Glossary](docs/glossary.md): terms from *blank deck* to *wheelbase*.
+14. [FAQ](docs/faq.md): short, sourced answers to 36 common questions, linked to the detailed pages.
+15. [About DeckArts](docs/about-deckarts.md): who maintains this guide.
 
 ## Questions answered
 
@@ -32,6 +33,7 @@ The guide is written in a neutral, encyclopedic style. Factual claims are tied t
 | How are skateboard decks printed? | [Printing methods](docs/printing-methods.md#1-overview) · [FAQ](docs/faq.md#how-are-skateboard-decks-printed) |
 | Screen printing vs heat transfer? | [Printing methods: Comparison](docs/printing-methods.md#6-comparison) · [FAQ](docs/faq.md#what-is-the-difference-between-screen-printing-and-heat-transfer-on-a-skateboard) |
 | How do you paint or customize a deck? | [Painting and customizing decks](docs/painting-and-customizing-decks.md#6-quick-reference-step-summary) |
+| What size should skateboard deck artwork be? | [Designing deck graphics: artwork size & bleed](docs/designing-deck-graphics-templates-and-file-specs.md#2-artwork-size-and-full-bleed) · [FAQ](docs/faq.md#what-size-should-skateboard-deck-artwork-be) |
 | What is a 7-ply deck & how is it made? | [Deck construction](docs/deck-construction.md#3-how-is-a-skateboard-deck-made) |
 | What does "Canadian maple" mean? | [Deck construction: Woods](docs/deck-construction.md#2-woods) · [FAQ](docs/faq.md#what-does-canadian-maple-mean) |
 | How do you hang a skateboard on a wall? | [Displaying and care](docs/displaying-and-care.md#3-mounting-types) · [FAQ](docs/faq.md#how-do-you-hang-a-skateboard-on-a-wall) |
